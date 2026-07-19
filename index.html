@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yang Fighting Set - Video Index</title>
+    <style>
+        :root {
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --text-color: #212529;
+            --primary-color: #0d6efd;
+            --border-radius: 8px;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+            color: #111;
+        }
+
+        header p {
+            color: #6c757d;
+            font-size: 1.1rem;
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .video-card {
+            background-color: var(--card-bg);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.2s ease;
+        }
+
+        .video-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+            height: 0;
+            overflow: hidden;
+            background-color: #000;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .video-info {
+            padding: 15px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .video-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin: 0 0 15px 0;
+        }
+
+        .video-link {
+            display: inline-block;
+            text-align: center;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-weight: 500;
+            transition: background-color 0.2s;
+        }
+
+        .video-link:hover {
+            background-color: #0b5ed7;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: #6c757d;
+            font-size: 0.9rem;
+            border-top: 1px solid #dee2e6;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Yang Fighting Set</h1>
+            <p>Video collection index and reference archive</p>
+        </header>
+
+        <main class="video-grid">
+            
+            <!-- Card 1 -->
+            <div class="video-card">
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/uEVHW0ORB_s" allowfullscreen></iframe>
+                </div>
+                <div class="video-info">
+                    <h2 class="video-title">1. Yang_FightingSet 1</h2>
+                    <a href="https://youtu.be/uEVHW0ORB_s" target="_blank" class="video-link">Watch on YouTube</a>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="video-card">
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/CGfdS89JKno" allowfullscreen></iframe>
+                </div>
+                <div class="video-info">
+                    <h2 class="video-title">2. Yang_FightingSet2</h2>
+                    <a href="https://youtu.be/CGfdS89JKno" target="_blank" class="video-link">Watch on YouTube</a>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="video-card">
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/0_drWRR9e8k" allowfullscreen></iframe>
+                </div>
+                <div class="video-info">
+                    <h2 class="video-title">3. Yang_FightingSet3</h2>
+                    <a href="https://youtu.be/0_drWRR9e8k" target="_blank" class="video-link">Watch on YouTube</a>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="video-card">
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/hedJdHSpyIw" allowfullscreen></iframe>
+                </div>
+                <div class="video-info">
+                    <h2 class="video-title">4. Yang_FightingSet4 (Part 3)</h2>
+                    <a href="https://youtu.be/hedJdHSpyIw" target="_blank" class="video-link">Watch on YouTube</a>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="video-card">
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/u9Q3XeNdDAY" allowfullscreen></iframe>
+                </div>
+                <div class="video-info">
+                    <h2 class="video-title">5. Yang_FightingSet5 (Part 4)</h2>
+                    <a href="https://youtu.be/u9Q3XeNdDAY" target="_blank" class="video-link">Watch on YouTube</a>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="video-card">
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/vGLokmZ1JMw" allowfullscreen></iframe>
+                </div>
+                <div class="video-info">
+                    <h2 class="video-title">6. Yang FightingSet6</h2>
+                    <a href="https://youtu.be/vGLokmZ1JMw" target="_blank" class="video-link">Watch on YouTube</a>
+                </div>
+            </div>
+
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Yang Fighting Set Archive. Hosted on GitHub Pages.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
